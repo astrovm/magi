@@ -7,7 +7,7 @@
     "@types/bun": "^1.4.2",
     "@typescript-eslint/eslint-plugin": "^8.71.1",
     "@typescript-eslint/parser": "^8.71.1",
-    "@typescript/native": "npm:typescript@~7.0.2",
+    "@typescript/native": "npm:typescript@~7.1.0",
     "codemirror": "^6.0.2",
     "eslint": "^10.12.0",
     "lib0": "^0.2.119",
@@ -19,7 +19,7 @@
   },
   "description": "A wizard worm that powers an orb.",
   "license": "MIT",
-  "packageManager": "bun@1.4.5",
+  "packageManager": "bun@1.5.0",
   "scripts": {
     "start": "wrangler dev --port 8788",
     "lint": "bunx eslint .",
